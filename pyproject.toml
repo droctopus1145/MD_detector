@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mdwatch"
+version = "0.1.0"
+description = "通过 SSH 持续监视远程 MD 任务的运行状态与模拟进度"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["rich>=12"]
+
+[project.scripts]
+mdwatch = "mdwatch.cli:main"
+
+[tool.setuptools]
+packages = ["mdwatch"]
