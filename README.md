@@ -1,4 +1,4 @@
-# mdwatch
+# MD_detector
 
 通过 SSH 持续监视远程 MD（分子动力学）任务的命令行工具。
 
